@@ -1,0 +1,734 @@
+{
+  "test 1": {
+    "tar version": "FAIL"
+  },
+  "test 10": {
+    "--pax-option compatibility": "FAIL"
+  },
+  "test 100": {
+    "name matching/transformation ordering": "FAIL"
+  },
+  "test 101": {
+    "keep-old-files": "FAIL"
+  },
+  "test 102": {
+    "skip-old-files": "FAIL"
+  },
+  "test 103": {
+    "keep-directory-symlink": "FAIL"
+  },
+  "test 104": {
+    "delay-directory-restore": "FAIL"
+  },
+  "test 105": {
+    "delay-directory-restore on reversed ordering": "FAIL"
+  },
+  "test 106": {
+    "--no-overwrite-dir": "FAIL"
+  },
+  "test 107": {
+    "--to-stdout": "FAIL"
+  },
+  "test 108": {
+    "extract over parent dir that is dangling symlink": "FAIL"
+  },
+  "test 109": {
+    "extracting existing dir with --backup": "FAIL"
+  },
+  "test 11": {
+    "--pax-option compatibility": "SKIP"
+  },
+  "test 110": {
+    "link mismatch": "FAIL"
+  },
+  "test 111": {
+    "single-volume label": "FAIL"
+  },
+  "test 112": {
+    "multi-volume label": "FAIL"
+  },
+  "test 113": {
+    "test-label option": "FAIL"
+  },
+  "test 114": {
+    "label with non-create option": "FAIL"
+  },
+  "test 115": {
+    "label with non-create option": "FAIL"
+  },
+  "test 116": {
+    "incremental": "FAIL"
+  },
+  "test 117": {
+    "restore broken symlinks from incremental": "FAIL"
+  },
+  "test 118": {
+    "restoring timestamps from incremental": "FAIL"
+  },
+  "test 119": {
+    "--listed for individual files": "FAIL"
+  },
+  "test 12": {
+    "checkpoint defaults": "FAIL"
+  },
+  "test 120": {
+    "working --listed": "FAIL"
+  },
+  "test 121": {
+    "incremental dump when the parent directory is unreadable": "FAIL"
+  },
+  "test 122": {
+    "--listed-incremental and --one-file-system": "FAIL"
+  },
+  "test 123": {
+    "--listed-incremental and remounted directories": "SKIP"
+  },
+  "test 124": {
+    "renamed files in incrementals": "FAIL"
+  },
+  "test 125": {
+    "proper icontents initialization": "FAIL"
+  },
+  "test 126": {
+    "incremental dumps with -C": "FAIL"
+  },
+  "test 127": {
+    "incremental dumps of nested directories": "FAIL"
+  },
+  "test 128": {
+    "incremental restores with -C": "FAIL"
+  },
+  "test 129": {
+    "filename normalization": "FAIL"
+  },
+  "test 13": {
+    "checkpoint interval": "FAIL"
+  },
+  "test 130": {
+    "incremental with alternating -C": "FAIL"
+  },
+  "test 131": {
+    "concatenated incremental archives (deletes)": "FAIL"
+  },
+  "test 132": {
+    "concatenated incremental archives (renames)": "FAIL"
+  },
+  "test 133": {
+    "file removed as we read it": "FAIL"
+  },
+  "test 134": {
+    "toplevel file removed": "FAIL"
+  },
+  "test 135": {
+    "directory removed before reading": "FAIL"
+  },
+  "test 136": {
+    "explicitly named directory removed before reading": "FAIL"
+  },
+  "test 137": {
+    "renamed dirs in incrementals": "FAIL"
+  },
+  "test 138": {
+    "move between hierarchies": "FAIL"
+  },
+  "test 139": {
+    "cyclic renames": "FAIL"
+  },
+  "test 14": {
+    "dot action": "FAIL"
+  },
+  "test 140": {
+    "renamed directory containing subdirectories": "FAIL"
+  },
+  "test 141": {
+    "renamed subdirectories": "FAIL"
+  },
+  "test 142": {
+    "chained renames": "FAIL"
+  },
+  "test 143": {
+    "changed file types in incrementals": "FAIL"
+  },
+  "test 144": {
+    "ignfail": "FAIL"
+  },
+  "test 145": {
+    "link count gt 2": "FAIL"
+  },
+  "test 146": {
+    "preserve hard links with --remove-files": "FAIL"
+  },
+  "test 147": {
+    "working -l with --remove-files": "FAIL"
+  },
+  "test 148": {
+    "link count is 1 but multiple occurrences": "FAIL"
+  },
+  "test 149": {
+    "long names in V7 archives": "FAIL"
+  },
+  "test 15": {
+    "dot action (compatibility syntax)": "FAIL"
+  },
+  "test 150": {
+    "long file names divisible by block size": "PASS"
+  },
+  "test 151": {
+    "ustar: unsplittable file name": "FAIL"
+  },
+  "test 152": {
+    "ustar: unsplittable path name": "FAIL"
+  },
+  "test 153": {
+    "ustar: splitting long names": "PASS"
+  },
+  "test 154": {
+    "old archives": "FAIL"
+  },
+  "test 155": {
+    "time: tricky time stamps": "FAIL"
+  },
+  "test 156": {
+    "time: clamping mtime": "FAIL"
+  },
+  "test 157": {
+    "multivolume dumps from pipes": "FAIL"
+  },
+  "test 158": {
+    "skipping a straddling member": "FAIL"
+  },
+  "test 159": {
+    "MV archive & long filenames": "FAIL"
+  },
+  "test 16": {
+    "dot action and interval": "FAIL"
+  },
+  "test 160": {
+    "split directory members in a MV archive": "FAIL"
+  },
+  "test 161": {
+    "Restoring after an out of sync volume": "FAIL"
+  },
+  "test 162": {
+    "Multivolumes with L=record_size": "FAIL"
+  },
+  "test 163": {
+    "volumes split at an extended header": "SKIP"
+  },
+  "test 164": {
+    "multivolume header creation": "FAIL"
+  },
+  "test 165": {
+    "bad next volume": "FAIL"
+  },
+  "test 166": {
+    "file start at the beginning of a posix volume": "FAIL"
+  },
+  "test 167": {
+    "--owner and --group": "FAIL"
+  },
+  "test 168": {
+    "--owner-map and --group-map": "FAIL"
+  },
+  "test 169": {
+    "sparse files": "FAIL"
+  },
+  "test 17": {
+    "compress: gzip": "FAIL"
+  },
+  "test 170": {
+    "extracting sparse file over a pipe": "FAIL"
+  },
+  "test 171": {
+    "storing sparse files > 8G": "FAIL"
+  },
+  "test 172": {
+    "storing long sparse file names": "FAIL"
+  },
+  "test 173": {
+    "listing sparse files bigger than 2^33 B": "FAIL"
+  },
+  "test 174": {
+    "storing sparse file using seek method": "FAIL"
+  },
+  "test 175": {
+    "sparse files with unicode names": "FAIL"
+  },
+  "test 176": {
+    "sparse files in MV archives": "FAIL"
+  },
+  "test 177": {
+    "sparse files in PAX MV archives, v.0.0": "FAIL"
+  },
+  "test 178": {
+    "sparse files in PAX MV archives, v.0.1": "FAIL"
+  },
+  "test 179": {
+    "sparse files in PAX MV archives, v.1.0": "FAIL"
+  },
+  "test 18": {
+    "compress: bzip2": "FAIL"
+  },
+  "test 180": {
+    "sparse file truncated while archiving": "FAIL"
+  },
+  "test 181": {
+    "file truncated in sparse region while comparing": "FAIL"
+  },
+  "test 182": {
+    "file truncated in data region while comparing": "FAIL"
+  },
+  "test 183": {
+    "update unchanged directories": "FAIL"
+  },
+  "test 184": {
+    "update directories": "FAIL"
+  },
+  "test 185": {
+    "update changed files": "FAIL"
+  },
+  "test 186": {
+    "update with chdir": "FAIL"
+  },
+  "test 187": {
+    "update with wildcards": "FAIL"
+  },
+  "test 188": {
+    "verify": "FAIL"
+  },
+  "test 189": {
+    "volume": "FAIL"
+  },
+  "test 19": {
+    "compress: xz": "FAIL"
+  },
+  "test 190": {
+    "volume header size": "SKIP"
+  },
+  "test 191": {
+    "compressed format recognition": "FAIL"
+  },
+  "test 192": {
+    "short input files": "FAIL"
+  },
+  "test 193": {
+    "updating short archives": "FAIL"
+  },
+  "test 194": {
+    "truncate": "FAIL"
+  },
+  "test 195": {
+    "grow": "FAIL"
+  },
+  "test 196": {
+    "sigpipe handling": "SKIP"
+  },
+  "test 197": {
+    "compressor program failure": "FAIL"
+  },
+  "test 198": {
+    "remove-files with compression": "SKIP"
+  },
+  "test 199": {
+    "remove-files with compression: grand-child": "FAIL"
+  },
+  "test 2": {
+    "decompressing from stdin": "FAIL"
+  },
+  "test 20": {
+    "compress: lzip": "SKIP"
+  },
+  "test 200": {
+    "remove-files with symbolic links": "FAIL"
+  },
+  "test 201": {
+    "remove-files with -C:rel in -c/non-incr. mode": "FAIL"
+  },
+  "test 202": {
+    "remove-files with -C:rel in -c/incr. mode": "FAIL"
+  },
+  "test 203": {
+    "remove-files with -C:rel in -r mode": "FAIL"
+  },
+  "test 204": {
+    "remove-files with -C:rel,rel in -c/non-incr. mode": "FAIL"
+  },
+  "test 205": {
+    "remove-files with -C:rel,rel in -c/incr. mode": "FAIL"
+  },
+  "test 206": {
+    "remove-files with -C:rel,rel in -r mode": "FAIL"
+  },
+  "test 207": {
+    "remove-files with -C:rel,abs in -c/non-incr. mode": "FAIL"
+  },
+  "test 208": {
+    "remove-files with -C:rel,abs in -c/incr. mode": "FAIL"
+  },
+  "test 209": {
+    "remove-files with -C:rel,abs in -r mode": "FAIL"
+  },
+  "test 21": {
+    "compress: lzop": "SKIP"
+  },
+  "test 210": {
+    "remove-files with -C:abs,rel in -c/non-incr. mode": "FAIL"
+  },
+  "test 211": {
+    "remove-files with -C:abs,rel in -c/incr. mode": "FAIL"
+  },
+  "test 212": {
+    "remove-files with -C:abs,rel in -r mode": "FAIL"
+  },
+  "test 213": {
+    "remove-files deleting two subdirs in -c/non-incr. mode": "FAIL"
+  },
+  "test 214": {
+    "remove-files deleting two subdirs in -c/incr. mode": "FAIL"
+  },
+  "test 215": {
+    "remove-files deleting two subdirs in -r mode": "FAIL"
+  },
+  "test 216": {
+    "remove-files on full directory in -c/non-incr. mode": "FAIL"
+  },
+  "test 217": {
+    "remove-files on full directory in -c/incr. mode": "FAIL"
+  },
+  "test 218": {
+    "remove-files on full directory in -r mode": "FAIL"
+  },
+  "test 219": {
+    "remove-files": "FAIL"
+  },
+  "test 22": {
+    "compress: zstd": "FAIL"
+  },
+  "test 220": {
+    "xattrs: basic functionality": "SKIP"
+  },
+  "test 221": {
+    "xattrs: change directory with -C option": "SKIP"
+  },
+  "test 222": {
+    "xattrs: trusted.* attributes": "SKIP"
+  },
+  "test 223": {
+    "xattrs: s/open/openat/ regression": "SKIP"
+  },
+  "test 224": {
+    "xattrs: keywords with '=' and '%'": "SKIP"
+  },
+  "test 225": {
+    "xattrs: exclude xattrs on create": "SKIP"
+  },
+  "test 226": {
+    "xattrs: xattrs and --skip-old-files": "SKIP"
+  },
+  "test 227": {
+    "xattrs: xattrs and read-only files": "SKIP"
+  },
+  "test 228": {
+    "acls: basic functionality": "SKIP"
+  },
+  "test 229": {
+    "acls: work with -C": "SKIP"
+  },
+  "test 23": {
+    "Exclude": "FAIL"
+  },
+  "test 230": {
+    "acls: default ACLs": "SKIP"
+  },
+  "test 231": {
+    "selinux: basic store/restore": "SKIP"
+  },
+  "test 232": {
+    "acls/selinux: special files & fifos": "SKIP"
+  },
+  "test 233": {
+    "capabilities: binary store/restore": "SKIP"
+  },
+  "test 234": {
+    "tar --one-top-level": "FAIL"
+  },
+  "test 235": {
+    "tar --one-top-level --show-transformed": "FAIL"
+  },
+  "test 236": {
+    "tar --one-top-level --transform": "FAIL"
+  },
+  "test 237": {
+    "tar --one-top-level --transform": "FAIL"
+  },
+  "test 238": {
+    "tar --one-top-level restoring permissions": "FAIL"
+  },
+  "test 239": {
+    "gtarfail": "SKIP"
+  },
+  "test 24": {
+    "Directory": "FAIL"
+  },
+  "test 240": {
+    "gtarfail2": "SKIP"
+  },
+  "test 241": {
+    "multi-fail": "SKIP"
+  },
+  "test 242": {
+    "ustar-big-2g": "SKIP"
+  },
+  "test 243": {
+    "ustar-big-8g": "SKIP"
+  },
+  "test 244": {
+    "pax-big-10g": "SKIP"
+  },
+  "test 25": {
+    "Several options": "FAIL"
+  },
+  "test 26": {
+    "The --add-file option": "FAIL"
+  },
+  "test 27": {
+    "multiple file lists": "PASS"
+  },
+  "test 28": {
+    "nested file lists": "FAIL"
+  },
+  "test 29": {
+    "recursive file lists": "FAIL"
+  },
+  "test 3": {
+    "mixing options": "FAIL"
+  },
+  "test 30": {
+    "files-from & recurse: toggle": "FAIL"
+  },
+  "test 31": {
+    "toggle --recursion (not) from -T": "FAIL"
+  },
+  "test 32": {
+    "-C in file lists": "FAIL"
+  },
+  "test 33": {
+    "empty entries": "FAIL"
+  },
+  "test 34": {
+    "0-separated file without -0": "FAIL"
+  },
+  "test 35": {
+    "--null enables verbatim reading": "FAIL"
+  },
+  "test 36": {
+    "empty file": "PASS"
+  },
+  "test 37": {
+    "entries with missing newlines": "PASS"
+  },
+  "test 38": {
+    "recursive extraction from --files-from": "FAIL"
+  },
+  "test 39": {
+    "trailing slash in --files-from": "FAIL"
+  },
+  "test 4": {
+    "interspersed options": "PASS"
+  },
+  "test 40": {
+    "tar --index-file=FILE --file=-": "FAIL"
+  },
+  "test 41": {
+    "tar cvf -": "PASS"
+  },
+  "test 42": {
+    "gzip": "FAIL"
+  },
+  "test 43": {
+    "recurse": "PASS"
+  },
+  "test 44": {
+    "recurse: toggle": "FAIL"
+  },
+  "test 45": {
+    "short records": "FAIL"
+  },
+  "test 46": {
+    "--numeric-owner basic tests": "FAIL"
+  },
+  "test 47": {
+    "working -C with --same-order": "FAIL"
+  },
+  "test 48": {
+    "multiple -C options": "FAIL"
+  },
+  "test 49": {
+    "append": "FAIL"
+  },
+  "test 5": {
+    "TAR_OPTIONS with string arguments": "FAIL"
+  },
+  "test 50": {
+    "appending files with long names": "FAIL"
+  },
+  "test 51": {
+    "append vs. create": "FAIL"
+  },
+  "test 52": {
+    "append with name transformation": "FAIL"
+  },
+  "test 53": {
+    "append with verify": "FAIL"
+  },
+  "test 54": {
+    "append after changed blocking": "FAIL"
+  },
+  "test 55": {
+    "transforming hard links on create": "FAIL"
+  },
+  "test 56": {
+    "transformations and GNU volume labels": "FAIL"
+  },
+  "test 57": {
+    "transforming escaped delimiters on create": "FAIL"
+  },
+  "test 58": {
+    "transforming hard link targets": "FAIL"
+  },
+  "test 59": {
+    "exclude": "FAIL"
+  },
+  "test 6": {
+    "occurrence compatibility": "FAIL"
+  },
+  "test 60": {
+    "exclude wildcards": "FAIL"
+  },
+  "test 61": {
+    "exclude: anchoring": "FAIL"
+  },
+  "test 62": {
+    "exclude: wildcards match slash": "FAIL"
+  },
+  "test 63": {
+    "exclude: case insensitive": "FAIL"
+  },
+  "test 64": {
+    "exclude: lots of excludes": "FAIL"
+  },
+  "test 65": {
+    "exclude: long files in pax archives": "FAIL"
+  },
+  "test 66": {
+    "exclude: --exclude-backups option": "FAIL"
+  },
+  "test 67": {
+    "--exclude-tag option": "FAIL"
+  },
+  "test 68": {
+    "--exclude-tag option and --listed-incremental": "FAIL"
+  },
+  "test 69": {
+    "--exclude-tag option in incremental pass": "FAIL"
+  },
+  "test 7": {
+    "occurrence compatibility": "FAIL"
+  },
+  "test 70": {
+    "--exclude-tag-under option": "FAIL"
+  },
+  "test 71": {
+    "--exclude-tag-under and --listed-incremental": "FAIL"
+  },
+  "test 72": {
+    "--exclude-tag-under option in incremental pass": "FAIL"
+  },
+  "test 73": {
+    "--exclude-tag-all option": "FAIL"
+  },
+  "test 74": {
+    "--exclude-tag-all and --listed-incremental": "FAIL"
+  },
+  "test 75": {
+    "--exclude-tag-all option in incremental pass": "FAIL"
+  },
+  "test 76": {
+    "--exclude-vcs-ignores memory allocation": "FAIL"
+  },
+  "test 77": {
+    "--exclude-vcs extract list compare": "FAIL"
+  },
+  "test 78": {
+    "deleting a member after a big one": "FAIL"
+  },
+  "test 79": {
+    "deleting a member from stdin archive": "FAIL"
+  },
+  "test 8": {
+    "--verify compatibility": "FAIL"
+  },
+  "test 80": {
+    "deleting members with long names": "FAIL"
+  },
+  "test 81": {
+    "deleting a large last member": "FAIL"
+  },
+  "test 82": {
+    "deleting non-existing member": "FAIL"
+  },
+  "test 83": {
+    "EOF detection": "FAIL"
+  },
+  "test 84": {
+    "extract over an existing directory": "FAIL"
+  },
+  "test 85": {
+    "extracting symlinks over an existing file": "PASS"
+  },
+  "test 86": {
+    "extraction loops": "FAIL"
+  },
+  "test 87": {
+    "extract + fnmatch": "FAIL"
+  },
+  "test 88": {
+    "extracting selected members from pax": "FAIL"
+  },
+  "test 89": {
+    "mode of extracted directories": "FAIL"
+  },
+  "test 9": {
+    "compress option compatibility": "FAIL"
+  },
+  "test 90": {
+    "extracting symlinks to a read-only dir": "FAIL"
+  },
+  "test 91": {
+    "restoring mode on existing directory": "FAIL"
+  },
+  "test 92": {
+    "extracting even when . and .. are unreadable": "FAIL"
+  },
+  "test 93": {
+    "-C and delayed setting of metadata": "FAIL"
+  },
+  "test 94": {
+    "scarce file descriptors": "SKIP"
+  },
+  "test 95": {
+    "extract dot permissions": "FAIL"
+  },
+  "test 96": {
+    "extract over symlinks": "FAIL"
+  },
+  "test 97": {
+    "extract -C symlink": "FAIL"
+  },
+  "test 98": {
+    "extract parent mkdir failure": "FAIL"
+  },
+  "test 99": {
+    "extract empty directory with -C": "FAIL"
+  }
+}
